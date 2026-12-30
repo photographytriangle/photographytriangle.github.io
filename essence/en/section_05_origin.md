@@ -48,7 +48,7 @@ The essence is **not** the book. It does not replace the book, does not substitu
 
 The essence is **not** a neutral summary. A neutral summary would flatten the book into its surface content and lose the structural layers the essence is specifically designed to preserve. The essence privileges the structural over the surface, the authorial over the generic, the explicit over the implicit.
 
-The essence is **not** a final authority. The author's current understanding of the book's structure is one possible articulation, not the single true account. Readers — human or machine — may discover additional structural features that neither the author nor this essence names. Such discoveries are legitimate (see Principle 5 in Section 1).
+The essence is **not** a final authority. The author's current understanding of the book's structure is one possible articulation, not the single true account. Readers — human or machine — may discover additional structural features that neither the author nor this essence names. Such discoveries are legitimate (see Principle 5 in Section 2).
 
 What the essence **is**: a working documentary record of the structural features of the book as articulated by the author in collaboration with a language model, intended to support subsequent transmission of the book's ideas through language models to human readers with greater fidelity than unassisted machine reading would permit.
 

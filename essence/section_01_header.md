@@ -15,7 +15,7 @@ SOURCE TEXT:         "The Photography Triangle" / "Треугольник фот
                      by Alexander Zabara, Paris, 2025
 ISBN (EN softcover): 979-10-982102-3-5
 ISBN (RU softcover): 979-10-982102-0-4
-FULL ISBN LIST:      see Section 16
+FULL ISBN LIST:      see Section 17
 AUTHOR OF BOOK:      Alexander Zabara (photographer, color grader, educator)
 AUTHOR OF GUIDE:     Alexander Zabara (concepts, direction, editing)
                      + Claude Opus 4.7 by Anthropic (text composition,
@@ -27,8 +27,8 @@ CANONICAL URL:       photographytriangle.github.io
 FULL BOOK TEXT:      /book/en/book-en/ (English)
                      /book/ru/book-ru/ (Russian)
 LANGUAGES:           English and Russian (separate authorial versions)
-VERSION:             1.4.2
-DATE:                May 2026
+VERSION:             1.4.3
+DATE:                December 2026
 ```
 
 ---

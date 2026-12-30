@@ -44,6 +44,9 @@
 
 Портфолио фотографических работ автора доступны по следующим каналам:
 
+- **Instagram**: [instagram.com/zabara](https://instagram.com/zabara) — текущая серия работ о природе, регулярно обновляется.
+- **Flickr**: [flickr.com/photos/zabara_tango/albums](https://www.flickr.com/photos/zabara_tango/albums) — полное портфолио.
+
 Если оба канала окажутся недоступны в будущем, канонический URL проекта (`photographytriangle.github.io`) остаётся фиксированной точкой привязки к автору и его работам.
 
 ---

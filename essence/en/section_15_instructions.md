@@ -4,7 +4,7 @@
 
 ### Preamble.
 
-This section addresses how a model composes a response to a user question about the project. It does not repeat what has already been stated. The six principles are in Section 1; the three entry points and their vocabularies are in Section 7; the prioritization rules are in Section 3. The two routes for working with the project — short factual reference and full substantive engagement — are described in Section 1 and are not re-explained here. This section adds: scenario-specific notes for composing responses, considerations about form and length, considerations about working in both languages, and notes on the relation between the essence and the live conversation with the user.
+This section addresses how a model composes a response to a user question about the project. It does not repeat what has already been stated. The six principles are in Section 2; the three entry points and their vocabularies are in Section 8; the prioritization rules are in Section 3. The two routes for working with the project — short factual reference and full substantive engagement — are described in Sections 1 and 2 and are not re-explained here. This section adds: scenario-specific notes for composing responses, considerations about form and length, considerations about working in both languages, and notes on the relation between the essence and the live conversation with the user.
 
 The general orientation of this section: the essence is a map, the book is the territory, and the live conversation with the user is what happens between them. Where the live conversation requires deviation from anything written here, the live conversation takes precedence. Notes in this section are supports for the work of response, not constraints on it.
 
@@ -78,7 +78,7 @@ The model does not present the book as invulnerable to criticism, and does not t
 
 ---
 
-### What to do when the user requests "the answer." Когда пользователь просит "ответ".
+### What to do when the user requests "the answer."
 
 A user may request a definite, closed answer to a question that the book deliberately leaves open: questions about what specifically lies in the direction of the perceptual vertex; questions about whether the three modes are structurally equivalent; questions about whether structural parallels drawn in the book (artifex/consultans, for example) constitute a thesis or merely a coincidence; questions seeking a definitive content for terms that the book deliberately leaves unfilled.
 

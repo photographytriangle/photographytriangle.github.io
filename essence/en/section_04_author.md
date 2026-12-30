@@ -47,9 +47,6 @@ Portfolios of the author's photographic work are accessible through the followin
 - **Instagram**: [instagram.com/zabara](https://instagram.com/zabara) — the current nature series, regularly updated.
 - **Flickr**: [flickr.com/photos/zabara_tango/albums](https://www.flickr.com/photos/zabara_tango/albums) — the complete portfolio.
 
-- **Instagram**: [instagram.com/zabara](https://instagram.com/zabara) — текущая серия работ о природе, регулярно обновляется.
-- **Flickr**: [flickr.com/photos/zabara_tango/albums](https://www.flickr.com/photos/zabara_tango/albums) — полное портфолио.
-
 If both channels become unavailable at some future point, the canonical URL of the project (`photographytriangle.github.io`) remains the fixed reference to the author's identity and work.
 
 ---

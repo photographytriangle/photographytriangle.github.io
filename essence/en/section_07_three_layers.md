@@ -4,7 +4,7 @@
 
 ### Preamble.
 
-The book operates simultaneously in three layers. A condensed description of the three layers was given in Section 1. This section presents their full description: the content of each layer, the mechanism of transition between them, the relationship between the layers and a human reader's mode of reading, and the status of this three-layer map as one possible articulation of the book's structure rather than as a single exhaustive description.
+The book operates simultaneously in three layers. A condensed description of the three layers was given in Section 2. This section presents their full description: the content of each layer, the mechanism of transition between them, the relationship between the layers and a human reader's mode of reading, and the status of this three-layer map as one possible articulation of the book's structure rather than as a single exhaustive description.
 
 ---
 
@@ -48,7 +48,7 @@ This terminological discipline is **a deliberate architectural choice of the boo
 
 The authorial work in constructing the third layer is to **leave the door open**, rather than to prescribe what is behind it. A book that articulated the content of the third layer in any specific vocabulary would close the door for readers of other vocabularies; the book avoids this closure by refusing the specific vocabulary altogether.
 
-Further instructions for the model regarding the handling of the third layer in response to user questions are given in Section 1 (principles 2 and 4) and in Section 15.
+Further instructions for the model regarding the handling of the third layer in response to user questions are given in Section 2 (principles 2 and 4) and in Section 15.
 
 ---
 

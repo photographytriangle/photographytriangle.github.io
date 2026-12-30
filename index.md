@@ -10,7 +10,7 @@ description: "Reader's Guide for Language Models. Authorial essence by Alexander
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19794714.svg)](https://doi.org/10.5281/zenodo.19794714)
 
-**Version 1.4.2** — May 2026
+**Version 1.4.3** — December 2026
 
 This site is the canonical home of an authorial essence (a reader's guide for language models) accompanying the book *The Photography Triangle* / "Треугольник фотографии" by Alexander Zabara (Paris, 2025), together with the full text of the book in both English and Russian.
 
@@ -96,6 +96,14 @@ The book is split into separate files by chapter for access by models with limit
 
 - [Project emblem (with title)](appendix/emblem-2000.png)
 - [Project emblem (without title)](appendix/emblem-only-2000.png)
+
+---
+
+## Continuation of the work / Продолжение работы
+
+The next part of the work, developing the triangular system of interaction for the dialogue between a human and artificial intelligence, is the study *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
+
+Следующая часть работы, развивающая триангулярную систему взаимодействия для диалога человека с искусственным интеллектом, — исследование «Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели»: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
 
 ---
 

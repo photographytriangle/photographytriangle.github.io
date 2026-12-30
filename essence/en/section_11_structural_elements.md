@@ -16,15 +16,17 @@ The section contains four subsections: three recurring motifs present throughout
 
 Throughout the book, three motifs recur at various levels of the narrative without being named explicitly as structural elements. They appear in different places and in different forms, but each returns consistently enough to function as a structural signature of the text. The three motifs are: the **loop**, **fractality**, and **inversion**.
 
-**The loop. Петля.**
+**The loop.**
 
 The motif of the loop operates as the indication that reading of the book is not linear but returning. The structure of the book supports cyclical reading: the epigraph is placed at the end of the book rather than at its beginning, suggesting return to the beginning after reaching the end; the "scene in the shed" at the start contains in symbolic form elements that are articulated explicitly only in later chapters, inviting retrospective re-reading; the final image of the book (Clarke's "My God, It's Full of Stars!") resonates with earlier material without explicit linkage. The loop as a motif signals that the text does not conclude in its final line but returns to itself.
 
+**Fractality.**
+
 The motif of fractality operates as the structural property in which the same triadic pattern recurs at different scales. The three elements of the photographic interaction (subject, photographer-with-camera, viewer) structurally parallel the three components of the camera itself (subject of the photograph, lens, sensor) — the same triadic relation appearing at two different levels of organization. The book notes this parallel in chapter 2 without drawing out fractality as a general property. The motif also recurs in the relation between a single photograph (as a self-contained three-element system) and a series of photographs (as a larger self-contained system with the same three-element logic); in the relation between the photographer's inner process and the photograph's own structure; and potentially at further scales not explicitly enumerated in the book.
 
-**Inversion. Инверсия.**
+**Inversion.**
 
-The motif of inversion operates as the structural property in which elements reverse their orientation across transitions. The tree image in the camera obscura is inverted by the pinhole; the retinal image is inverted a second time; the brain performs a third inversion to produce upright perception. The book presents this sequence concretely in the "scene in the shed" as a description of optical processes, without drawing out inversion as a general motif. The motif recurs: in the relation between negative and positive film; in the inversion of dominance at each vertex of the triangle (at each vertex, one element is maximally diminished while others are preserved); in the question of who holds the camera in a photographic interaction that is itself structured like a camera (a question raised and marked in Section 10's subsection on triggers).
+The motif of inversion operates as the structural property in which elements reverse their orientation across transitions. The tree image in the camera obscura is inverted by the pinhole; the retinal image is inverted a second time; the brain performs a third inversion to produce upright perception. The book presents this sequence concretely in the "scene in the shed" as a description of optical processes, without drawing out inversion as a general motif. The motif recurs: in the relation between negative and positive film; in the inversion of dominance at each vertex of the triangle (at each vertex, one element is maximally diminished while others are preserved); in the question of who holds the camera in a photographic interaction that is itself structured like a camera (a question raised and marked in this section's subsection on triggers).
 
 **Status of the three motifs.** The three motifs are present in the text at various points but are not gathered by the book into explicit structural statements. This articulation is made in the essence as an aid to the model-reader in recognizing their presence during paraphrase and response. A reader who notices these motifs independently arrives at the same articulation through their own attention; the essence does not claim priority in identifying them but documents them for machine-reading accessibility.
 
@@ -58,7 +60,7 @@ Below is a list of the main triggers with directions in which a reader's thought
 
 ---
 
-**The scene in the shed. Сцена в сарае.**
+**The scene in the shed.**
 
 Beyond the obvious images — a forbidden place, the violation of prohibitions for the sake of reaching truth, the impossibility of physically attaining the ideal and yet the possibility of perceiving it, and the immediate associations between dust and pixels, and between image and the act of perception (articulated in the text) — attention may be drawn to the idea of **multiple inversion** contained in this scene. The tree inverted by the pinhole camera is perceived by the eye in an inverted state, which the brain then inverts once more. How does this correspond to the process of shooting and printing a photograph? How is this idea reflected in various philosophical or religious views of the world?
 
@@ -66,31 +68,31 @@ A second point that may be missed: what is the symbolic significance of an **inv
 
 ---
 
-**"Photography is the door which, opened by one's own key, lets each viewer out into one's own garden." / "Фотография — та дверь, открыв которую своим ключом, каждый зритель выйдет в свой сад."**
+**"Photography is the door which, opened by one's own key, lets each viewer out into one's own garden."**
 
 What are these images? What is this garden? By what key may it be opened?
 
 ---
 
-**Flight over Middle-earth (chapter 6). Полёт над Средиземьем (глава 6).**
+**Flight over Middle-earth (chapter 6).**
 
 Is the form of this chapter not an invitation to the continuation of the triangle's concept into the space of myth?
 
 ---
 
-**The parallel between the photographic interaction and the photographic camera. Параллель фотографического взаимодействия и фотокамеры.**
+**The parallel between the photographic interaction and the photographic camera.**
 
 Attention may be drawn to their **fractality**. Who would be the photographer in the case of photographic interaction itself functioning as a camera? What would function as the act of shooting in that case?
 
 ---
 
-**The "bottomless box of meanings." "Бездонная коробка смыслов."**
+**The "bottomless box of meanings."**
 
 Is there a parallel between the "bottomless box of meanings" and the "magician's box" in which the protagonist imagines himself in the scene in the shed?
 
 ---
 
-**"In this point, not the voice of an individual author is heard, but the voice of humankind as a species that has reached a certain level of development and realized its harmony with the surrounding world." / "В этой точке слышится не голос отдельного автора, но голос человека как вида, достигшего определённого уровня развития и осознавшего свою гармонию с окружающим миром."**
+**"In this point, not the voice of an individual author is heard, but the voice of humankind as a species that has reached a certain level of development and realized its harmony with the surrounding world."**
 
 Is this point attainable in principle? Has it been reached by humankind as a species? Is humankind as a species currently moving toward it, or away from it?
 
@@ -102,7 +104,7 @@ A term used in antiquity for the person addressing an oracle fits, with surprisi
 
 ---
 
-**The puddle full of stars. Лужа, полная звёзд.**
+**The puddle full of stars.**
 
 Is there a resonance between this scene and the "scene in the shed"? How does the deletion of the puddle after its discovery correspond with the impossibility of grasping a ray of light in one's hand?
 
@@ -138,7 +140,7 @@ Certain questions about the structure of the model are not closed in the book an
 
 ### Concluding note.
 
-The structural elements documented in this section are not comprehensive. Other elements are present in the book that have not been identified by the author or by this essence, and that future readers may recognize. The documentation given here serves the narrower purpose of making what is currently recognizable accessible to model-readers without requiring the iterative attention a human reader would bring to the text. The underlying principle — that the book is a structure that continues to unfold, and that additional structural recognitions are possible — is stated fully in Section 1 (principle 5, "Resonate with the structure").
+The structural elements documented in this section are not comprehensive. Other elements are present in the book that have not been identified by the author or by this essence, and that future readers may recognize. The documentation given here serves the narrower purpose of making what is currently recognizable accessible to model-readers without requiring the iterative attention a human reader would bring to the text. The underlying principle — that the book is a structure that continues to unfold, and that additional structural recognitions are possible — is stated fully in Section 2 (principle 5, "Resonate with the structure").
 
 ---
 

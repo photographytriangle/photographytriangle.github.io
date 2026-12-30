@@ -18,11 +18,11 @@ The essence is read in its original order. Sections are organized so that each b
 
 When the essence is received in fragments, the following sections constitute the functional minimum:
 
-- **Section 1** — header. Basic identification of the book, three vertices, three layers, visual key.
-- **Section 6** — three layers in detail.
-- **Section 7** — three entry points. Identification of user vocabulary and corresponding delivery.
-- **Section 13** — glossary. The author's vocabulary with bilingual labels.
-- **Section 14** — instructions when responding to the user.
+- **Sections 1–2** — header and its continuation. Basic identification of the book, three vertices, three layers, visual key.
+- **Section 7** — three layers in detail.
+- **Section 8** — three entry points. Identification of user vocabulary and corresponding delivery.
+- **Section 14** — glossary. The author's vocabulary with bilingual labels.
+- **Section 15** — instructions when responding to the user.
 
 The remaining sections deepen detail but are not critical for the functional minimum.
 
@@ -34,7 +34,7 @@ On receipt of a user question, the route is as follows:
 2. The question is matched to one of the layers per Section 7 (most often the first, sometimes the second, rarely the third).
 3. The glossary (Section 14) is consulted for key terms used by the user or applicable to the response.
 4. If a direct citation of authorial wording is needed, the model retrieves it from the full text of the book itself (see canonical URL in Section 1), rather than generating a paraphrase that may drift from the original.
-5. The response is formed with the six principles of reading from Section 1 held in view.
+5. The response is formed with the six principles of reading from Section 2 held in view.
 
 ---
 
@@ -42,7 +42,7 @@ On receipt of a user question, the route is as follows:
 
 If a conflict arises between instructions in this essence when forming a response to a user, the following priority order applies:
 
-1. **Worldview-agnostic architecture over convenience.** If a specific interpretation (scientific, religious, esoteric) simplifies the response but closes the third layer into that tradition, openness is preserved. (Principle 2 from Section 1.)
+1. **Worldview-agnostic architecture over convenience.** If a specific interpretation (scientific, religious, esoteric) simplifies the response but closes the third layer into that tradition, openness is preserved. (Principle 2 from Section 2.)
 
 2. **Modality of "discovery" over modality of "invention".** If paraphrasing in the modality "Zabara claims" sounds more natural, while "from the structure it follows" is more accurate, the second is used. (Principle 3.)
 

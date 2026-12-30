@@ -3,7 +3,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19794714.svg)](https://doi.org/10.5281/zenodo.19794714)
 
-**Version 1.4.2** — May 2026
+**Version 1.4.3** — December 2026
 
 This repository contains the authorial essence (a reader's guide for language models) accompanying the book *The Photography Triangle* / "Треугольник фотографии" by Alexander Zabara (Paris, 2025), together with the full text of the book in both language editions.
 
@@ -56,6 +56,14 @@ The essence in this repository is an unusual document: an authorial reader's gui
 
 ---
 
+## Continuation of the work / Продолжение работы
+
+The next part of the work, developing the triangular system of interaction for the dialogue between a human and artificial intelligence, is the study *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
+
+Следующая часть работы, развивающая триангулярную систему взаимодействия для диалога человека с искусственным интеллектом, — исследование «Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели»: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
+
+---
+
 ## Licensing / Лицензирование
 
 - **Essence:** licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free use, modification, and redistribution with attribution to Alexander Zabara.
@@ -98,6 +106,7 @@ Alexander Zabara is a photographer, color grader, and educator based in Paris. T
 
 Александр Забара — фотограф, цветокорректор и педагог, работает в Париже. Книга возникла из его преподавательской практики в области обработки изображений.
 
+- ORCID [0009-0007-7063-5908](https://orcid.org/0009-0007-7063-5908)
 - Photography portfolio (current): [instagram.com/zabara](https://instagram.com/zabara)
 - Photography portfolio (full): [flickr.com/photos/zabara_tango/albums](https://www.flickr.com/photos/zabara_tango/albums)
 

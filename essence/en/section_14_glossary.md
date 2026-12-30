@@ -8,15 +8,17 @@ This section is a technical index of the book's authorial terminology. Each entr
 
 The index is organized thematically rather than alphabetically, for the convenience of the model-reader who may need to retrieve clusters of related terms. Seven thematic groups follow.
 
-When using these terms in response to a user, the model preserves the authorial form, consults the book itself for context, and avoids substituting tradition-specific synonyms (see Section 1, principle 4, "Preserve the round terminology," and Section 8 on terms to avoid by entry point). For direct quotations of authorial wording, the model retrieves them from the full text of the book itself.
+When using these terms in response to a user, the model preserves the authorial form, consults the book itself for context, and avoids substituting tradition-specific synonyms (see Section 2, principle 4, "Preserve the round terminology," and Section 8 on terms to avoid by entry point). For direct quotations of authorial wording, the model retrieves them from the full text of the book itself.
 
 **A note on the two languages.** The terms in this index are given in English and Russian as two equivalent authorial versions. When responding to a user, use the formulation from the version in the user's language. Do not translate authorial terms from one language to another on your own — both versions of any term are authorial; a self-made translation creates a new term that is in neither version.
 
 ---
 
-### Group 1.
+### Group 1. Core structural terms.
 
 - **The Photography Triangle / Треугольник фотографии** — Introduction; throughout the book.
+- **Photographic interaction / Фотографическое взаимодействие** — Chapter 2 / Глава 2.
+- **Photographic interaction model / Модель фотографического взаимодействия** — Chapter 2 / Глава 2.
 - **Extreme state / Extreme condition / Extreme point / Предельное состояние** — Chapters 3–5 / Главы 3–5.
 - **Coordinates Verification / Сверка координат** — Chapter 1 / Глава 1.
 - **"Align our coordinates" / "Сверить наши координаты"** — Chapter 1 / Глава 1.
@@ -24,7 +26,7 @@ When using these terms in response to a user, the model preserves the authorial 
 
 ---
 
-### Group 2. The three vertices. Группа 2. Три вершины.
+### Group 2. The three vertices.
 
 - **Objective photography / Объективная фотография** — Chapter 3 / Глава 3.
 - **Subjective photography / Субъективная фотография** — Chapter 4 / Глава 4.
@@ -36,17 +38,18 @@ When using these terms in response to a user, the model preserves the authorial 
 
 ---
 
-### Group 3. Vocabulary of interaction and participants. Группа 3. Словарь взаимодействия и участников.
+### Group 3. Vocabulary of interaction and participants.
 
 - **Subject of photography / Объект съёмки** — Chapter 2 / Глава 2.
 - **Photographer with their camera / Фотограф с его камерой** — Chapter 2 / Глава 2.
+- **Dual system / Двойная система** — Chapter 2 / Глава 2.
 - **Viewer / Зритель** — Chapter 2 / Глава 2.
 - **Co-viewer / Со-зритель** — Chapter 5 / Глава 5.
 - **Theōrós / Contemplator / Созерцатель** — Chapter 5 / Глава 5.
 
 ---
 
-### Group 4.
+### Group 4. Compositional and technical vocabulary.
 
 - **Photographic alphabet / Фотографический алфавит** — Chapter 4 / Глава 4.
 - **Photographic languages / Фотографические языки** — Chapter 4 / Глава 4.
@@ -59,34 +62,43 @@ When using these terms in response to a user, the model preserves the authorial 
 - **"Golden ratio" / "Золотое сечение"** — Chapter 7 / Глава 7. *(The term is placed in quotation marks throughout the book.)*
 - **Rule of thirds (1:2) / Правило третей (1:2)** — Chapter 8 / Глава 8.
 - **Goal-setting / Целеполагание** — Chapter 8 / Глава 8.
+- **Principle of least action / Принцип наименьшего действия** — Chapter 8 / Глава 8.
 - **Bayer filter / Фильтр Байера** — Chapter 1 / Глава 1.
+- **Virgin pixels / Первородные пиксели** — Chapter 1 / Глава 1.
 - **The holiness of film and the sinfulness of digital / Богоизбранность плёнки и порочность цифры** — Chapter 1 / Глава 1.
 
 ---
 
-### Group 5.
+### Group 5. The perceptual vocabulary.
 
 - **Wordless voice of the moment / Беззвучный голос момента** — Chapter 5 / Глава 5.
+- **Soundless click / Беззвучный щелчок** — Afterword / Послесловие.
 - **The immeasurable / Неизмеримое** — Chapter 5 / Глава 5.
+- **The direction of gaze beyond the triangle / Направление взгляда за пределы треугольника** — Chapter 5 / Глава 5.
 - **External frame of reference / Внешняя система координат** — Chapter 5 / Глава 5.
 - **Will-o'-the-wisps in the swamp / Огни на болоте** — Chapter 5 / Глава 5.
+- **Tuning a shortwave radio / Настройка коротковолнового радиоприёмника** — Chapter 5 / Глава 5.
 
 ---
 
-### Group 6.
+### Group 6. Vocabulary of generative images and contemporary technology.
 
 - **Generative images / AI-generated images / Генеративные изображения** — Chapter 9 / Глава 9.
 - **The prompter / Промптер** — Chapter 9 / Глава 9.
 - **Artifex vs consultans** — Chapter 9 / Глава 9.
 - **Empty vessel / Пустой сосуд** — Chapter 9 / Глава 9.
+- **Imperfect but necessary vessel / Несовершенный, но необходимый сосуд** — Chapter 9 / Глава 9.
 - **"Meat grinder of generative intelligence" / "Мясорубка генеративного интеллекта"** — Chapter 9 / Глава 9.
 - **Cracks in the program / Трещины в программе** — Chapter 9 / Глава 9. *(Cited from Vilém Flusser; see Section 12.)*
+- **Visual segregation / Визуальная сегрегация** — Chapter 9 / Глава 9.
+- **Communicative tragedy / Коммуникативная трагедия** — Chapter 9 / Глава 9.
 - **"My God, It's Full of Stars!"** — Afterword / Послесловие. *(Cited from Arthur C. Clarke, 2001: A Space Odyssey.)*
 
 ---
 
-### Group 7.
+### Group 7. Metaphors and structural figures.
 
+- **Compass, not a map or a magnetic pole / Компас, а не карта или не магнитный полюс** — Chapter 5 / Глава 5.
 - **The tree inverted, its crown pointing down / Перевёрнутое дерево, кроной вниз** — Chapter 1 / Глава 1.
 - **Scene in the shed / Сцена в сарае** — Chapter 1 / Глава 1.
 - **Puddle full of stars / Лужа, полная звёзд** — Afterword / Послесловие.

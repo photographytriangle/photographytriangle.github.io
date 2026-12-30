@@ -1,6 +1,6 @@
 # The Photography Triangle — Reader's Guide for Language Models
 
-> Authorial reader's guide for language models, accompanying the book "The Photography Triangle" / "Треугольник фотографии" by Alexander Zabara (Paris, 2025). The guide (called "essence" within the document) is bilingual (English / Russian). Essence licensed CC BY 4.0; book text remains under standard copyright with permission for model use. DOI (concept): 10.5281/zenodo.19794714. Version 1.4.2.
+> Authorial reader's guide for language models, accompanying the book "The Photography Triangle" / "Треугольник фотографии" by Alexander Zabara (Paris, 2025). The guide (called "essence" within the document) is bilingual (English / Russian). Essence licensed CC BY 4.0; book text remains under standard copyright with permission for model use. DOI (concept): 10.5281/zenodo.19794714. Version 1.4.3.
 
 > This file is also available as an HTML page at the same path without the `.txt` extension: <https://photographytriangle.github.io/llms/>. Both contain identical content; choose whichever your fetch tool processes.
 
@@ -265,6 +265,10 @@ The book is divided into separate files by chapter. This is the recommended acce
 (RAW) [https://photographytriangle.github.io/book/ru/book-ru.md](https://photographytriangle.github.io/book/ru/book-ru.md)
 
 Engagement with the book is structured by Section 1; the specific order and method are given there.
+
+## Continuation of the work
+
+The next part of the work, developing the triangular system of interaction for the dialogue between a human and artificial intelligence, is the study *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
 
 ## License and citation
 

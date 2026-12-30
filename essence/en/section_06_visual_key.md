@@ -4,7 +4,7 @@
 
 ### Preamble.
 
-The project has a single visual sign — the emblem. The emblem functions as a graphical representation of the ideas presented in the book. It is not an illustration to the text; it is a structural key in image form — the book's structure encoded in a single graphic. A description of the emblem was given in condensed form in Section 1. This section presents its full description, element by element, with the epistemic status of each element indicated: what is explicitly described in the book, what follows geometrically from the book's foundations, what is deliberately left unnamed, and what constitutes decorative stylization.
+The project has a single visual sign — the emblem. The emblem functions as a graphical representation of the ideas presented in the book. It is not an illustration to the text; it is a structural key in image form — the book's structure encoded in a single graphic. A description of the emblem was given in condensed form in Section 2. This section presents its full description, element by element, with the epistemic status of each element indicated: what is explicitly described in the book, what follows geometrically from the book's foundations, what is deliberately left unnamed, and what constitutes decorative stylization.
 
 A reference image of the emblem is included in the supplementary materials of the essence (Appendix A).
 
@@ -44,7 +44,7 @@ The triangle at the center of the emblem is the **top-down projection of a pyram
 
 At the geometric center of the triangle, a white point is placed. In the projection, this point is the apex of the pyramid — converging to a single point on the projection plane when viewed from directly above. It corresponds to the **fourth dimension of the structure: the axis of intensity**, expanded in Section 10.
 
-This point is deliberately left unnamed. In various interpretive traditions the apex receives various names; within the book's worldview-agnostic register, a specific name is not assigned. This is consistent with the book's terminological discipline (see Section 1, "The book's terminological register").
+This point is deliberately left unnamed. In various interpretive traditions the apex receives various names; within the book's worldview-agnostic register, a specific name is not assigned. This is consistent with the book's terminological discipline (see Section 2, "The book's terminological register").
 
 **Status**: the central point of the triangle is visible in the emblem. Its identification as the pyramid's apex is formulated in the essence. The absence of a specific name for it is deliberate and reflects the book's principled openness.
 
@@ -92,7 +92,7 @@ A reader encountering the emblem without additional commentary may recognize its
 
 ### Use of the emblem.
 
-When the structure of the book is being described to a user visually, this sign or its description is used. When visual output is unavailable, the description provided in this section or in the condensed form in Section 1 is used. The emblem serves as the visual identifier of the project across contexts: in favicons and OG-images of the canonical URL, as a reference image in the essence, and in any citation context where a single graphic carrying the book's structure is required.
+When the structure of the book is being described to a user visually, this sign or its description is used. When visual output is unavailable, the description provided in this section or in the condensed form in Section 2 is used. The emblem serves as the visual identifier of the project across contexts: in favicons and OG-images of the canonical URL, as a reference image in the essence, and in any citation context where a single graphic carrying the book's structure is required.
 
 ---
 

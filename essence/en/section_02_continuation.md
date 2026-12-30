@@ -100,7 +100,7 @@ Three letters **O**, **P**, **S** are placed along the radii of the outer circle
 
 The triad **square — triangle — circle = matter — mind — the immeasurable** exists in many traditional triads describing reality: body/soul/spirit; sat/chit/ananda in Vedanta; Popper's World-1/World-2/World-3; hyle/psyche/pneuma in Greco-Hellenistic anthropology. The symbolic meanings of the three shapes are present across these traditions and align with the vertices of the triangle.
 
-At the center of the emblem is a triangle with a white point at the geometric center. This is the **top-down projection of a pyramid onto a plane**: view from above, at 90°. The point at the center is the pyramid's apex, converging to a single point on the projection plane — in two-dimensional representation, this corresponds to the **fourth dimension: the axis of intensity** (see Section 10). The three black dots at the midpoints of the triangle's sides are the points of the "golden ratio" on the axes between pairs of vertices (see Section 9).
+At the center of the emblem is a triangle with a white point at the geometric center. This is the **top-down projection of a pyramid onto a plane**: view from above, at 90°. The point at the center is the pyramid's apex, converging to a single point on the projection plane — in two-dimensional representation, this corresponds to the **fourth dimension: the axis of intensity** (see Section 10). The three black dots at the midpoints of the triangle's sides are the points of the "golden ratio" on the axes between pairs of vertices (see Section 11).
 
 The nine-pointed star in the background is a geometric consequence of the structure of the described model.
 

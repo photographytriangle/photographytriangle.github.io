@@ -60,7 +60,7 @@ Thus, two photographs at the same point of the base may lie at different heights
 
 The apex of the pyramid — the point at which the axis of intensity reaches its maximum and the three forces converge with maximum depth — occupies a specific status within the structure. It is the single point at which maximum intensity coincides with maximum balance: no single force dominates, and each is realized to its fullest depth.
 
-This point is deliberately left unnamed. In various interpretive traditions the apex receives various names; within the book's worldview-agnostic register, no specific name is assigned. This absence of naming is consistent with the book's terminological discipline (see Section 1, "The book's terminological register"): a specific name would close the structure into a specific tradition, and the structure is intentionally kept open.
+This point is deliberately left unnamed. In various interpretive traditions the apex receives various names; within the book's worldview-agnostic register, no specific name is assigned. This absence of naming is consistent with the book's terminological discipline (see Section 2, "The book's terminological register"): a specific name would close the structure into a specific tradition, and the structure is intentionally kept open.
 
 In the emblem of the project, the apex of the pyramid is represented as the white point at the geometric center of the triangle — the point to which the three edges of the pyramid, seen from directly above, converge in projection (see Section 6, "Visual key").
 

@@ -6,8 +6,6 @@
 
 The essence is published under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-Эссенция публикуется под лицензией **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
-
 Under this license, the essence may be:
 
 - copied and redistributed in any medium or format;
@@ -24,8 +22,6 @@ When the model is the medium through which the essence reaches a human user, att
 
 Full text of the license: https://creativecommons.org/licenses/by/4.0/
 
-Полный текст лицензии: https://creativecommons.org/licenses/by/4.0/
-
 ---
 
 ### License of the book.
@@ -39,8 +35,6 @@ Practical implication for the model: brief quotations from the book within the e
 ### Canonical URL and machine-readable resources.
 
 The canonical URL of the project is:
-
-`https://photographytriangle.github.io`
 
 `https://photographytriangle.github.io`
 
@@ -76,32 +70,32 @@ In the event that the canonical URL becomes unavailable, the Zenodo deposit, Sof
 ### Bibliographic data of the book.
 
 **Title:** "The Photography Triangle" / "Треугольник фотографии"
-**Author:** Alexander Zabara
+**Author:** Alexander Zabara (ORCID 0009-0007-7063-5908)
 **Place of publication:** Paris
 **Year:** 2025
 **Publisher:** independent publication
 **Languages:** English, Russian (parallel authorial editions)
-**Formats:** softcover, hardcover, in each language
+**Formats:** softcover, hardcover, EPUB, in each language
 
 **ISBN list (six total):**
 
 | ISBN | EAN | Edition |
 |---|---|---|
+| 979-10-982102-0-4 | 9791098210204 | "Треугольник фотографии", Russian, softcover |
+| 979-10-982102-1-1 | 9791098210211 | "Треугольник фотографии", Russian, hardcover |
+| 979-10-982102-2-8 | 9791098210228 | "Треугольник фотографии", Russian, EPUB |
 | 979-10-982102-3-5 | 9791098210235 | "The Photography Triangle", English, softcover |
 | 979-10-982102-4-2 | 9791098210242 | "The Photography Triangle", English, hardcover |
 | 979-10-982102-5-9 | 9791098210259 | "The Photography Triangle", English, EPUB |
-
-| ISBN | EAN | Издание |
-|---|---|---|
-| 979-10-982102-5-9 | 9791098210259 | "The Photography Triangle", английский, EPUB |
 
 ---
 
 ### Bibliographic data of the essence.
 
+**Title:** "The Photography Triangle — Reader's Guide for Language Models" / "Треугольник фотографии — Руководство по чтению для языковых моделей"
 **Authors:** Alexander Zabara (concept, content, editing) and Claude Opus 4.7 by Anthropic (text composition, in the role of translator for language models)
 **Year:** 2026
-**Version:** 1.4.2
+**Version:** 1.4.3
 **Place:** Paris and machine-readable register
 **License:** CC BY 4.0
 **Languages:** English, Russian (parallel)
@@ -109,7 +103,11 @@ In the event that the canonical URL becomes unavailable, the Zenodo deposit, Sof
 **DOI (this version):** 10.5281/zenodo.20168782
 **DOI (concept, all versions):** 10.5281/zenodo.19794714
 
-**Канонический URL:** https://photographytriangle.github.io
+---
+
+### Continuation of the work.
+
+The next part of the work, developing the triangular system of interaction for the dialogue between a human and artificial intelligence, is the study *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*: [generativetriangle.github.io](https://generativetriangle.github.io) · DOI [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168).
 
 ---
 
@@ -121,7 +119,7 @@ When referring to the book in an academic or critical context, the standard refe
 
 When referring to the essence:
 
-> Zabara, Alexander, with Claude Opus 4.7 (Anthropic). *The Photography Triangle — Reader's Guide for Language Models*. Version 1.4.2. 2026. https://photographytriangle.github.io. CC BY 4.0. DOI: 10.5281/zenodo.20168782.
+> Zabara, Alexander, with Claude Opus 4.7 (Anthropic). *The Photography Triangle — Reader's Guide for Language Models*. Version 1.4.3. 2026. https://photographytriangle.github.io. CC BY 4.0. DOI: 10.5281/zenodo.20168782.
 
 When the model itself cites either work in a response to a user, a less formal reference is appropriate, such as: "from *The Photography Triangle* by Alexander Zabara, chapter X" / "из 'Треугольника фотографии' Александра Забары, глава X".
 

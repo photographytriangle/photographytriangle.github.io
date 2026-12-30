@@ -4,7 +4,7 @@
 
 ### Preamble.
 
-The three vertices of the triangle — objective, subjective, perceptual — are the three extreme states of photographic interaction, each reached by maximally diminishing one of the three necessary elements. A condensed description of the three vertices was given in Section 1. This section presents the detailed description: for each vertex, the element diminished and its role in the extreme state; the color coding assigned to the vertex and its reasoning; the book's authorial characteristics of the vertex; quotable formulas introduced in the book for that vertex; the vertex's unattainability in practice; and orientational notes for the model-reader on distinguishing each vertex from the others when responding to user questions.
+The three vertices of the triangle — objective, subjective, perceptual — are the three extreme states of photographic interaction, each reached by maximally diminishing one of the three necessary elements. A condensed description of the three vertices was given in Section 2. This section presents the detailed description: for each vertex, the element diminished and its role in the extreme state; the color coding assigned to the vertex and its reasoning; the book's authorial characteristics of the vertex; quotable formulas introduced in the book for that vertex; the vertex's unattainability in practice; and orientational notes for the model-reader on distinguishing each vertex from the others when responding to user questions.
 
 Detailed formulations of the book's terms, including their exact phrasing in Russian and English, are given in the glossary (Section 14). For direct quotations of authorial wording, the model consults the full text of the book itself.
 

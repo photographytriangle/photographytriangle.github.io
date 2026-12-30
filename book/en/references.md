@@ -514,7 +514,7 @@ The judge notes that Stability AI and Midjourney, in their motions to dismiss, d
 
 Research demonstrating that language and diffusion models, when trained exclusively on their own generated data, gradually “forget” the true distribution and lose diversity — indicating the inevitable accumulation of synthetic samples in datasets and the subsequent risk of quality degradation:
 
-Bommasani, R., et al. “AI models collapse when trained on recursively generated data”. Nature, 619(7965):548–556, 2024.
+Shumailov, I., et al. “AI models collapse when trained on recursively generated data”. Nature, 631(8022):755–759, 2024.
 
 Research extending the concept of “model collapse” to multimodal systems (vision-language models and diffusion generators), demonstrating performance degradation without regular infusions of “clean” training data:
 
@@ -547,3 +547,7 @@ Nannam, Raviv Babu. “Camera Control Through the Centuries: From Human Hands to
 Afterword:
 
 Clarke, A. C. “2001: A Space Odyssey”. New York: New American Library, 1968. ISBN 0-451-16637-6.
+
+Continuation of the work — the triangular system of interaction developed for the dialogue between a human and artificial intelligence:
+
+Zabara, A. “The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model”. Zenodo, 2026. https://doi.org/10.5281/zenodo.25789168
